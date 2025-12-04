@@ -1,0 +1,82 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	
+<title>newService</title>
+<link href="menu.css" rel="stylesheet" type="text/css">
+<style type="text/css">
+	.title{
+		padding-left: 20px;
+		padding-top: 50px;
+		font-weight: bold;
+	}
+	.detail{
+		padding-left: 20px;
+		width: 80%;
+	}
+	
+</style>
+</head>
+
+<body>
+	
+	<div class="top">
+		<a href="index.html"><img src="BarName.png" width="40%" alt=""/></a>
+		
+		<button class="hamburger-btn" id="js-hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+</div>
+
+  <ul class="ddmenu" id="js-menu">
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="#">商品情報</a>
+  <ul>
+    <li><a href="menu.html">メニュー</a></li>
+  </ul>
+  </li>	
+    <li><a href="#">ニュース</a>
+      <ul>
+        <li><a href="newMenu.html">新商品</a></li>
+        <li><a href="newService.html">新サービス</a></li>
+      </ul>
+    </li>
+    <li><a href="#">店舗情報</a>
+      <ul>
+        <li><a href="shinjuku.html">新宿本店</a></li>
+        <li><a href="unoe.html">上野店</a></li>
+        
+      </ul>
+    </li>
+    <li><a href="#">会社情報</a>
+      <ul>
+        <li><a href="profile.html">会社概要</a></li>
+        <li><a href="CEO.html">社長挨拶</a></li>
+        
+      </ul>
+    </li>
+  </ul>
+	
+	<p class="title">【新サービス】スマホで簡単注文！「モバイルオーダー」導入のお知らせ 2025.4.5 (Sat)</p>
+	<p class="detail">いつもご利用いただきありがとうございます。 この度、お客様ご自身のスマートフォンから簡単にご注文いただける「モバイルオーダー」システムを導入いたしました。 <br>スタッフを呼ぶ手間なく、お好きなタイミングで追加のドリンクやデザートをご注文いただけます。 <br>レジでの待ち時間がない「スマホ決済」にも対応しておりますので、ぜひご活用ください。</p>
+	
+	<p class="title">使えば使うほどお得に！公式ポイントアプリ導入のお知らせ 2024.1.15(Mon)</p>
+	<p class="detail">ご来店ごとにお得なポイントが貯まる、公式スマートフォンアプリができました！ <br>貯まったポイントはお会計時にご利用いただけるほか、アプリ会員様限定のクーポンや最新情報をお届けします。 <br>今なら初回ダウンロードで「ドリンク1杯無料」クーポンをプレゼント中です！</p>
+	
+	<img class="logo" src="logo.png" width="20%" alt=""/>
+	
+	<script>
+    const hamburger = document.getElementById('js-hamburger');
+    const menu = document.getElementById('js-menu');
+
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      menu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

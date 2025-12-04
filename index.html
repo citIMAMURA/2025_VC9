@@ -1,0 +1,68 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>index</title>
+	
+<link href="menu.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+
+<div class="top">
+	<a href="index.html"><img src="BarName.png" width="40%" alt=""/></a>
+	
+	<button class="hamburger-btn" id="js-hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+</div>
+
+  <ul class="ddmenu" id="js-menu">
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="#">商品情報</a>
+  <ul>
+    <li><a href="menu.html">メニュー</a></li>
+  </ul>
+  </li>	
+    <li><a href="#">ニュース</a>
+      <ul>
+        <li><a href="newMenu.html">新商品</a></li>
+        <li><a href="newService.html">新サービス</a></li>
+      </ul>
+    </li>
+    <li><a href="#">店舗情報</a>
+      <ul>
+        <li><a href="shinjuku.html">新宿本店</a></li>
+        <li><a href="ueno.html">上野店</a></li>
+        
+      </ul>
+    </li>
+    <li><a href="#">会社情報</a>
+      <ul>
+        <li><a href="profile.html">会社概要</a></li>
+        <li><a href="CEO.html">社長挨拶</a></li>
+        
+      </ul>
+    </li>
+  </ul>
+  <div class="tytle">トラットリア・デル・ソルチバ ～千葉の太陽とイタリアの恵み～</div>
+  <p>千葉の豊かな旬の恵みを厳選し、イタリアのマンマが作るような素朴で心温まる家庭料理をご提供します。</p>
+  <p>手打ちパスタや焼き立てパンと共に、アットホームな空間でゆったりと。皆様の「ただいま」をお待ちしております。</p>
+  
+  <img class="logo" src="logo.png" width="20%" alt=""/>
+	
+	<script>
+    const hamburger = document.getElementById('js-hamburger');
+    const menu = document.getElementById('js-menu');
+
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      menu.classList.toggle('active');
+    });
+  </script>
+	
+</body>
+</html>

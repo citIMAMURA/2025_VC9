@@ -1,0 +1,82 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	
+<title>newMenu</title>
+<link href="menu.css" rel="stylesheet" type="text/css">
+<style type="text/css">
+	.title{
+		padding-left: 20px;
+		padding-top: 50px;
+		font-weight: bold;
+	}
+	.detail{
+		padding-left: 20px;
+		width: 80%;
+	}
+	
+</style>
+</head>
+
+<body>
+	
+	<div class="top">
+		<a href="index.html"><img src="BarName.png" width="40%" alt=""/></a>
+		
+		<button class="hamburger-btn" id="js-hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+</div>
+
+  <ul class="ddmenu" id="js-menu">
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="#">商品情報</a>
+  <ul>
+    <li><a href="menu.html">メニュー</a></li>
+  </ul>
+  </li>	
+    <li><a href="#">ニュース</a>
+      <ul>
+        <li><a href="newMenu.html">新商品</a></li>
+        <li><a href="newService.html">新サービス</a></li>
+      </ul>
+    </li>
+    <li><a href="#">店舗情報</a>
+      <ul>
+        <li><a href="shinjuku.html">新宿本店</a></li>
+        <li><a href="ueno.html">上野店</a></li>
+        
+      </ul>
+    </li>
+    <li><a href="#">会社情報</a>
+      <ul>
+        <li><a href="profile.html">会社概要</a></li>
+        <li><a href="CEO.html">社長挨拶</a></li>
+        
+      </ul>
+    </li>
+  </ul>
+	
+	<p class="title">【お知らせ】不動の人気No.1「自家製ティラミス」が、さらに美味しくリニューアルしました！2025.11.15 (Sat)</p>
+	<p class="detail">オープン以来、多くのお客様に愛されてきた自家製ティラミスが、この冬さらに美味しく生まれ変わりました。<br>使用するマスカルポーネチーズをより濃厚なものに変更し、エスプレッソの香りも一層引き立つよう、なめらかな口溶けはそのままに、"大人のティラミス"へと進化しました。 <br>食後のひとときを締めくくる、自慢の逸品をぜひご賞味ください。</p>
+	
+	<p class="title">【新メニュー】メインディッシュに「仔羊の香草グリル」が仲間入り！2025.11.10(Mon)</p>
+	<p class="detail">メイン料理に、柔らかくジューシーな「仔羊の香草グリル」が加わりました。 ローズマリーの香りと共にシンプルに焼き上げ、仔羊本来の旨味を引き出します。赤ワインとの相性も抜群です。</p>
+	
+	<img class="logo" src="logo.png" width="20%" alt=""/>
+	
+	<script>
+    const hamburger = document.getElementById('js-hamburger');
+    const menu = document.getElementById('js-menu');
+
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      menu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

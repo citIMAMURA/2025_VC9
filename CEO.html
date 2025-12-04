@@ -1,0 +1,76 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	
+<title>CEO</title>
+	<link href="menu.css" rel="stylesheet" type="text/css">
+<link href="CEO.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+	
+<div class="top">
+	<a href="index.html"><img src="BarName.png" width="40%" alt=""/></a>
+	
+	<button class="hamburger-btn" id="js-hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+</div>
+<ul class="ddmenu" id="js-menu">
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="#">商品情報</a>
+  <ul>
+    <li><a href="menu.html">メニュー</a></li>
+  </ul>
+  </li>	
+    <li><a href="#">ニュース</a>
+      <ul>
+        <li><a href="newMenu.html">新商品</a></li>
+        <li><a href="newService.html">新サービス</a></li>
+      </ul>
+    </li>
+    <li><a href="#">店舗情報</a>
+      <ul>
+        <li><a href="shinjuku.html">新宿本店</a></li>
+        <li><a href="ueno.html">上野店</a></li>
+        
+      </ul>
+    </li>
+    <li><a href="#">会社情報</a>
+      <ul>
+        <li><a href="profile.html">会社概要</a></li>
+        <li><a href="CEO.html">社長挨拶</a></li>
+        
+      </ul>
+    </li>
+  </ul>
+<h1>社長挨拶</h1>
+<div class="wrap">
+  <div class="Greeting">
+    <p>皆様、ようこそいらっしゃいました。  オーナーの小野寺 豊 (おのでら ゆたか)でございます。<br>
+      私たちは、温暖な千葉の太陽が育んだ瑞々しい野菜や海の幸、豊かな大地の恵みを、イタリアの陽気な家庭料理として皆様にお届けしたいという情熱を胸に、この場所を創り上げました。<br>
+      お店に並ぶ一皿一皿は、新鮮な地元食材を厳選し、イタリアのマンマが作るような素朴で心温まる味わいを、手作りにこだわりご提供しております。<br>手打ちパスタ、焼き立てのパン、季節のドルチェ。これら全てが、皆様の食卓に笑顔と感動をもたらすことを願っております。<br>
+    美味しい料理とワインを通じて、皆様に心豊かなひとときをお届けできるよう、スタッフ一同、真心を込めておもてなしいたします。</p>
+  </div>
+	</div>
+	
+	<div style="clear: both;"></div>
+	
+	<img class="logo" src="logo.png" width="20%" alt=""/>
+	
+	<script>
+    const hamburger = document.getElementById('js-hamburger');
+    const menu = document.getElementById('js-menu');
+
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      menu.classList.toggle('active');
+    });
+  </script>
+	
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	
+<title>menu</title>
+	<link href="menu.css" rel="stylesheet" type="text/css">
+<style type="text/css">
+#title {
+    font-family: "游ゴシック Medium";
+    color: #800000;
+    padding-left: 40px;
+}
+.kinds{
+    font-family: "游ゴシック Medium";
+    font-size: 30px;
+    height: 0px;
+}
+.menu {
+    float: left;
+    width: 25%;
+}
+.shop {
+    width: 100%;
+}
+.menu-photo{
+    padding-left: 20px;
+    border-style: none;
+}
+.wrap {
+	display: flex;
+	flex-wrap: wrap;
+}
+p {
+    font-size: large;
+    font-family: "MS Gothic", monospace;
+    font-weight: bolder;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+h2 {
+    padding-left: 20px;
+    padding-top: 20px;
+	font-size: large;
+}
+</style>
+</head>
+
+<body>
+	
+<div class="top">
+	<a href="index.html"><img src="BarName.png" width="40%" alt=""/></a>
+	
+	<button class="hamburger-btn" id="js-hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+</div>
+	
+<ul class="ddmenu" id="js-menu">
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="#">商品情報</a>
+  <ul>
+    <li><a href="menu.html">メニュー</a></li>
+  </ul>
+  </li>	
+    <li><a href="#">ニュース</a>
+      <ul>
+        <li><a href="newMenu.html">新商品</a></li>
+        <li><a href="newService.html">新サービス</a></li>
+      </ul>
+    </li>
+    <li><a href="#">店舗情報</a>
+      <ul>
+        <li><a href="shinjuku.html">新宿本店</a></li>
+        <li><a href="ueno.html">上野店</a></li>
+        
+      </ul>
+    </li>
+    <li><a href="#">会社情報</a>
+      <ul>
+        <li><a href="profile.html">会社概要</a></li>
+        <li><a href="CEO.html">社長挨拶</a></li>
+        
+      </ul>
+    </li>
+  </ul>
+<div id="title">
+  <h1>メニュー</h1>
+</div>
+	
+<p class="kinds">アラカルト</p>
+<div class="wrap">
+<div class="menu">
+	<h2>パテ・ド・カンパーニュ</h2>
+	<img class="menu-photo" src="PateDeCampagne.jpg" width="80%" alt=""/>
+	<p>フランスの田舎風パテ。<br>粗挽き肉の食感と旨味が詰まった冷製オードブルです。<br>マスタードやワインとよく合います。</p>
+</div>
+<div class="menu">
+	<h2>カプレーゼ</h2>
+	<img class="menu-photo" src="Caprese.jpg" width="80%" alt=""/>
+	<p>トマトとモッツァレラチーズ、バジルを重ねたイタリアのサラダ。<br>オリーブオイルと塩でシンプルに味わいます。</p>
+</div>
+<div class="menu">
+	<h2>プロシュット・クルード</h2>
+	<img class="menu-photo" src="Pancetta.jpg" width="80%" alt=""/>
+	<p>イタリア産生ハム。<br>豚もも肉を長期熟成させた、芳醇な香りとまろやかな塩気が特徴です。</p>
+</div>
+<div class="menu">
+	<h2>シーザーサラダ</h2>
+	<img class="menu-photo" src="CaesarSalad.jpg" width="80%" alt=""/>
+	<p>新鮮なロメインレタスを、濃厚な自家製ドレッシングで。 <br>削りたてのパルミジャーノと、香ばしいクルトンがアクセントです。</p>
+</div>
+</div>
+	
+<p class="kinds">パスタ</p>
+	<div class="wrap">
+<div class="menu">
+	<h2>カルボナーラ</h2>
+	<img class="menu-photo" src="カルボナーラ.jpg" width="80%" alt=""/>
+	<p>パンチェッタの塩気と濃厚な卵、チーズが絡み合うローマ伝統の味。黒胡椒がアクセント。</p>
+</div>
+<div class="menu">
+	<h2>ボロネーゼ</h2>
+	<img class="menu-photo" src="ボロネーゼ.jpeg" width="80%" alt=""/>
+	<p>コトコトじっくり煮込んだ挽き肉と香味野菜の旨味。コク深い味わいの定番ミートソースです。</p>
+</div>
+<div class="menu">
+	<h2>ペペロンチーノ</h2>
+	<img class="menu-photo" src="ペペロンチーノ.jpg" width="80%" alt=""/>
+	<p>ニンニクの香りと唐辛子の辛味が食欲をそそる、シンプルながら奥深いオイルパスタ。</p>
+</div>
+<div class="menu">
+	<h2>ジェノベーゼ</h2>
+	<img class="menu-photo" src="ジェノベーゼ.jpg" width="80%" alt=""/>
+	<p>バジルの爽やかな香りと松の実、チーズのコクが豊かな、ジェノヴァ発祥の緑のソース。</p>
+</div>
+</div>
+	
+<p class="kinds">メイン料理</p>
+	<div class="wrap">
+<div class="menu">
+	<h2>牛リブロースのタリアータ</h2>
+	<img class="menu-photo" src="牛リブロースのタリアータ.jpg" width="80%" alt=""/>
+	<p>香ばしく焼き上げた牛肉を、バルサミコソースとパルミジャーノで。ルッコラと共に。</p>
+</div>
+<div class="menu">
+	<h2>本日鮮魚のアクアパッツァ</h2>
+	<img class="menu-photo" src="本日鮮魚のアクアパッツァ.png" width="90%" alt=""/>
+	<p>新鮮な魚介類を、トマトやオリーブと共に白ワインで蒸し煮にしたナポリの名物料理です。</p>
+</div>
+<div class="menu">
+	<h2>みやじ豚のグリル</h2>
+	<img class="menu-photo" src="みやじ豚のグリル.jpg" width="80%" alt=""/>
+	<p>旨味の濃い「みやじ豚」の肩ロースをシンプルにグリル。素材の味をお楽しみください。</p>
+</div>
+<div class="menu">
+	<h2>鶏もも肉のカチャトーラ</h2>
+	<img class="menu-photo" src="鶏もも肉のカチャトーラ.jpg" width="80%" alt=""/>
+	<p>「猟師風」という意味の、鶏肉とキノコのトマト煮込み。ハーブの香りが食欲をそそります。</p>
+</div>
+</div>
+	
+<p class="kinds">アルコール</p>
+	<div class="wrap">
+<div class="menu">
+	<h2>ビール</h2>
+	<img class="menu-photo" src="ビール.jpg" width="80%" alt=""/>
+	<p>冷たい生ビール（プレミアム・モルツ）のほか、スッキリとした飲み口のイタリアンビール「ペローニ」もご用意しています。</p>
+</div>
+<div class="menu">
+	<h2>ワイン</h2>
+	<img class="menu-photo" src="ワイン.jpg" width="80%" alt=""/>
+	<p>お料理に合わせて、ソムリエ厳選のイタリア産ワインをグラス・ボトルでご提供します。（赤・白・スパークリング）</p>
+</div>
+<div class="menu">
+	<h2>カクテル各種</h2>
+	<img class="menu-photo" src="カクテル.jpeg" width="80%" alt=""/>
+	<p>カンパリやアペロールを使ったイタリア定番のカクテルから、スタンダードなカクテルまで。食前酒（アペリティーボ）にもどうぞ。</p>
+</div>
+<div class="menu">
+	<h2>ハイボール</h2>
+	<img class="menu-photo" src="ハイボール.jpg" width="80%" alt=""/>
+	<p>お食事の味を引き立てる、爽快な喉越しの角ハイボール。ジンジャーハイボールもございます。</p>
+</div>
+</div>
+	
+<p class="kinds">デザート</p>
+	<div class="wrap">
+<div class="menu">
+	<h2>自家製ティラミス</h2>
+	<img class="menu-photo" src="ティラミス.jpg" width="80%" alt=""/>
+	<p>冷たい生ビール（プレミアム・モルツ）のほか、スッキリとした飲み口のイタリアンビール「ペローニ」もご用意しています。</p>
+</div>
+<div class="menu">
+	<h2>濃厚パンナコッタ ベリーソース添え</h2>
+	<img class="menu-photo" src="濃厚パンナコッタ ベリーソース添え.jpg" width="80%" alt=""/>
+	<p>お料理に合わせて、ソムリエ厳選のイタリア産ワインをグラス・ボトルでご提供します。（赤・白・スパークリング）</p>
+</div>
+<div class="menu">
+	<h2>本日のジェラート</h2>
+	<img class="menu-photo" src="本日のジェラート.jpg" width="80%" alt=""/>
+	<p>カンパリやアペロールを使ったイタリア定番のカクテルから、スタンダードなカクテルまで。食前酒（アペリティーボ）にもどうぞ。</p>
+</div>
+<div class="menu">
+	<h2>アフォガート</h2>
+	<img class="menu-photo" src="アフォガート.png" width="80%" alt=""/>
+	<p>お食事の味を引き立てる、爽快な喉越しの角ハイボール。ジンジャーハイボールもございます。</p>
+</div>
+</div>
+	
+	<img class="logo" src="logo.png" width="20%" alt=""/>
+	
+	<script>
+    const hamburger = document.getElementById('js-hamburger');
+    const menu = document.getElementById('js-menu');
+
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      menu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

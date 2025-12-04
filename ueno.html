@@ -1,0 +1,107 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	
+<title>ueno</title>
+<link href="menu.css" rel="stylesheet" type="text/css">
+<style type="text/css">
+	.name{
+		padding-left: 20px;
+		padding-top: 50px;
+		font-weight: bold;
+		font-size: 30px
+	}
+	.item{
+		padding-left: 20px;
+		width: 80%;
+		font-weight: bold;
+		font-size: 20px
+	}
+	.detail{
+		padding-left: 20px;
+		width: 50%;
+		padding-bottom: 30px;
+		font-size: 15px
+	}
+	</style>
+</head>
+
+<body>
+	
+<div class="top">
+	<a href="index.html"><img src="BarName.png" width="40%" alt=""/></a>
+	
+	<button class="hamburger-btn" id="js-hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+</div>
+
+  <ul class="ddmenu" id="js-menu">
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="#">商品情報</a>
+  <ul>
+    <li><a href="menu.html">メニュー</a></li>
+  </ul>
+  </li>	
+    <li><a href="#">ニュース</a>
+      <ul>
+        <li><a href="newMenu.html">新商品</a></li>
+        <li><a href="newService.html">新サービス</a></li>
+      </ul>
+    </li>
+    <li><a href="#">店舗情報</a>
+      <ul>
+        <li><a href="shinjuku.html">新宿本店</a></li>
+        <li><a href="ueno.html">上野店</a></li>
+        
+      </ul>
+    </li>
+    <li><a href="#">会社情報</a>
+      <ul>
+        <li><a href="profile.html">会社概要</a></li>
+        <li><a href="CEO.html">社長挨拶</a></li>
+        
+      </ul>
+    </li>
+  </ul>
+	
+	<p class="name">上野店</p>
+	
+	<p class="item">住所</p>
+	<p class="detail">〒110-0005 東京都台東区上野2-99-99 ChibaTech上野ビル 3F</p>
+	
+	<p class="item">アクセス</p>
+	<p class="detail">JR「御徒町駅」北口より徒歩3分<br>JR「上野駅」不忍口より徒歩5分<br>地下鉄銀座線「上野広小路駅」A3出口より徒歩1分<br>京成「上野駅」より徒歩5分</p>
+	
+	<p class="item">営業時間</p>
+	<p class="detail">【ランチ】 11:30～14:00 (L.O. 13:30)<br>【ディナー】17:30～24:00 (L.O. 23:30)</p>
+	
+	<p class="item">定休日</p>
+	<p class="detail">毎週木曜日</p>
+	
+	<p class="item">席数</p>
+	<p class="detail">全100席<br>(カウンター席：20席、テーブル席：32席、個室：4室・12名まで)</p>
+	
+	<p class="item">決済方法</p>
+	<p class="detail">・現金<br>・クレジットカード（VISA, Master, JCB, AMEX, Diners）<br>・電子マネー（Suica, PASMO, iD, PayPay など）</p>
+	
+	<p class="item">その他</p>
+	<p class="detail">・店内喫煙可能<br>・Wi-Fi利用可</p>
+	
+	<img class="logo" src="logo.png" width="20%" alt=""/>
+	
+	<script>
+    const hamburger = document.getElementById('js-hamburger');
+    const menu = document.getElementById('js-menu');
+
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      menu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
